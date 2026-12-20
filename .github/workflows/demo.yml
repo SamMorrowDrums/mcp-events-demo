@@ -1,0 +1,10 @@
+name: demo
+
+on:
+  workflow_dispatch:
+
+jobs:
+  work:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "doing trivial work" && sleep 10
